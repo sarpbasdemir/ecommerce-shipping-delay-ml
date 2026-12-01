@@ -1,6 +1,8 @@
 # E-Commerce Supply Chain: Shipment Delay Prediction (LightGBM + Optuna + SHAP)
 
-An Industrial Engineering machine learning project predicting shipment delay risk (`Reached.on.Time_Y.N`) across 10,999 e-commerce deliveries, tuned with **Optuna**, explained with **SHAP**, and served via an interactive **Streamlit** web app.
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?logo=streamlit&logoColor=white)](https://sarpbasdemir-ecommerce-shipping-delay.streamlit.app/)
+
+An Industrial Engineering machine learning project predicting shipment delay risk (`Reached.on.Time_Y.N`) across 10,999 e-commerce deliveries, tuned with **Optuna**, explained with **SHAP**, and served via an interactive **Streamlit** web app: **https://sarpbasdemir-ecommerce-shipping-delay.streamlit.app/**
 
 ## Project Structure
 - `ecommerce_shipping_delay_lgbm_shap.ipynb`: End-to-end Kaggle notebook featuring EDA, domain feature engineering, 25-trial **Optuna** Bayesian optimization, 5-fold stratified cross-validation (`LogisticRegression`, `RandomForest`, `LightGBM_Tuned`), and **SHAP** explainability.
